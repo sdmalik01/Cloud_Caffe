@@ -1,0 +1,100 @@
+{
+  "intents": [
+    {
+      "name": "menu.browse",
+      "keywords": ["menu", "items", "list", "what do you have", "food", "drinks", "show", "see", "options", "catalogue", "everything"],
+      "responseTemplate": "Here's our menu! ☕ We serve **Hot Coffee**, **Cold Coffee**, **Snacks**, **Desserts**, and **Specials**. Which category interests you?",
+      "followUpChips": ["Hot Coffee", "Cold Coffee", "Snacks", "Desserts"]
+    },
+    {
+      "name": "menu.recommend",
+      "keywords": ["recommend", "suggest", "best", "try", "what should", "popular", "favorite", "favourite", "good", "amazing", "top"],
+      "responseTemplate": "Our top picks today are:\n🥇 **{item1}** — ₹{price1}\n🥈 **{item2}** — ₹{price2}\n🥉 **{item3}** — ₹{price3}\nWant details on any of these?",
+      "followUpChips": ["Tell me more", "Best combo deal", "Something cold"]
+    },
+    {
+      "name": "menu.bestseller",
+      "keywords": ["bestseller", "most ordered", "famous", "everyone orders", "number one", "top selling", "highest rated"],
+      "responseTemplate": "Our #1 bestseller is the **{item}** at ₹{price} — it's ordered by 8 in 10 of our customers! 🔥 Want to add it to your cart?",
+      "followUpChips": ["Add to cart", "Show more bestsellers", "What else?"]
+    },
+    {
+      "name": "cafe.timings",
+      "keywords": ["open", "close", "timing", "hours", "time", "when", "schedule", "working hours"],
+      "responseTemplate": "We're open **Monday–Saturday, 8:00 AM to 9:00 PM**, and **Sunday 9:00 AM to 6:00 PM**. ☕ See you soon!",
+      "followUpChips": ["Show menu", "What's popular?", "Today's specials"]
+    },
+    {
+      "name": "order.combo",
+      "keywords": ["combo", "deal", "offer", "discount", "save", "bundle", "pair", "value", "together"],
+      "responseTemplate": "Great combos for you! 🎁\n\n☕ **Latte + Croissant** — ₹299 (save ₹11!)\n🧊 **Cold Brew + Brownie** — ₹349 (save ₹11!)\n🍰 **Cappuccino + Cheesecake** — ₹399 (save ₹21!)\n\nWhich one catches your eye?",
+      "followUpChips": ["Add first combo", "More combos", "Budget options"]
+    },
+    {
+      "name": "menu.cold",
+      "keywords": ["cold", "iced", "chill", "cold brew", "frappe", "summer", "refreshing", "cool", "frozen"],
+      "responseTemplate": "Cooling down? ❄️ Try our:\n\n🧊 **Classic Cold Brew** — ₹200\n🍦 **Iced Caramel Latte** — ₹240\n🥭 **Mango Frappé** — ₹260\n🍵 **Iced Matcha Latte** — ₹220\n\nAll perfectly chilled!",
+      "followUpChips": ["Most popular cold drink", "Add Cold Brew", "Something warm instead"]
+    },
+    {
+      "name": "menu.budget",
+      "keywords": ["cheap", "budget", "affordable", "under 200", "low price", "economical", "inexpensive", "value"],
+      "responseTemplate": "Budget-friendly picks that don't compromise on taste! 💰\n\n☕ **Espresso** — ₹120\n🫖 **Masala Chai Latte** — ₹160\n🥐 **Butter Croissant** — ₹110\n🍪 **Artisan Cookies** — ₹120\n\nAll delicious, all easy on the wallet!",
+      "followUpChips": ["Best combo under ₹300", "Show full menu", "Today's specials"]
+    },
+    {
+      "name": "menu.dietary",
+      "keywords": ["vegan", "vegetarian", "gluten free", "dairy free", "allergy", "allergen", "nut free", "lactose", "healthy"],
+      "responseTemplate": "We've got you covered! 🌿 We have several **vegan**, **gluten-free**, and **dairy-free** options. What's your preference? I'll filter the perfect picks for you!",
+      "followUpChips": ["Vegan options", "Gluten-free", "Dairy-free"]
+    },
+    {
+      "name": "greeting",
+      "keywords": ["hello", "hi", "hey", "good morning", "good afternoon", "good evening", "howdy", "sup"],
+      "responseTemplate": "Hey there! 👋 Welcome to **BrewMind Café**! I'm Brew, your AI barista. What can I help you discover today?",
+      "followUpChips": ["What's popular?", "Show menu", "Recommend something"]
+    },
+    {
+      "name": "thanks",
+      "keywords": ["thank", "thanks", "thank you", "appreciate", "awesome", "great", "perfect", "wonderful"],
+      "responseTemplate": "You're welcome! 😊 It's my pleasure to help. Is there anything else you'd like to explore? The menu is full of surprises! ✨",
+      "followUpChips": ["Show desserts", "Surprise me!", "That's all"]
+    },
+    {
+      "name": "menu.specials",
+      "keywords": ["special", "specials", "today", "limited", "seasonal", "exclusive", "unique", "new"],
+      "responseTemplate": "Today's specials are handcrafted with love! ✨\n\n🎃 **Pumpkin Spice Latte** — ₹260 (Seasonal!)\n🍨 **Affogato** — ₹240 (Chef's Pick!)\n🌹 **Rose Cardamom Latte** — ₹250 (NEW!)\n🥥 **Coconut Mocha Cooler** — ₹270 (NEW!)",
+      "followUpChips": ["Add to cart", "Tell me more", "Regular menu"]
+    },
+    {
+      "name": "menu.hot",
+      "keywords": ["hot", "warm", "steaming", "cozy", "comfort", "heated"],
+      "responseTemplate": "Warming up? ☕ Our hot favorites:\n\n☕ **Classic Espresso** — ₹120\n☕ **Velvet Cappuccino** — ₹180 (Chef's Pick!)\n☕ **Café Latte** — ₹200\n☕ **Belgian Mocha** — ₹220\n🫖 **Masala Chai Latte** — ₹160",
+      "followUpChips": ["Best hot coffee", "Add Cappuccino", "Show all"]
+    }
+  ],
+  "chipSets": {
+    "initial": [
+      { "label": "What's popular? 🔥", "triggerText": "What's popular?" },
+      { "label": "Today's specials ✨", "triggerText": "What are today's specials?" },
+      { "label": "Show me the menu 📋", "triggerText": "Show me the menu" }
+    ],
+    "postRecommendation": [
+      { "label": "Show me more", "triggerText": "Show me more recommendations" },
+      { "label": "Budget options 💰", "triggerText": "Show me budget options" },
+      { "label": "Something cold 🧊", "triggerText": "Show me cold drinks" }
+    ],
+    "postMenu": [
+      { "label": "Best combo deal 🎁", "triggerText": "What's the best combo deal?" },
+      { "label": "Quick snacks 🥐", "triggerText": "Show me quick snacks" },
+      { "label": "Café timings ⏰", "triggerText": "What are your timings?" }
+    ],
+    "postAction": [
+      { "label": "More items", "triggerText": "Show me more items" },
+      { "label": "View cart 🛒", "triggerText": "Show my cart" },
+      { "label": "Something else", "triggerText": "Recommend something different" }
+    ]
+  },
+  "fallbackResponse": "I'm still learning! 🤔 I'm best at helping with our menu, bestsellers, and today's specials. Try asking about those, or pick one of the suggestions below!",
+  "welcomeMessage": "Hi there! ☕ I'm **Brew**, your AI café assistant. I know everything about our menu, combos, and specials. What can I get for you today?"
+}
